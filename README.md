@@ -69,3 +69,7 @@ python3 tools/parse_test.py --feishu  # 用飞书里的真实识别结果回归�
 ## 隐私
 
 账单数据只存在你自己的飞书多维表格里。`config.json`（含 App Secret）、`backup/`、`samples/` 已在 `.gitignore` 中排除，不会被提交。
+
+## 许可证
+
+[MIT](LICENSE)：可以自由使用、修改和分发，保留版权声明即可。
