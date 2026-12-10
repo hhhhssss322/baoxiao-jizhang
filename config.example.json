@@ -1,0 +1,5 @@
+{
+  "app_id": "cli_xxxxxxxxxxxxxxxx",
+  "app_secret": "在飞书开放平台“凭证与基础信息”里复制",
+  "app_token": "多维表格链接里 /base/ 后面那一段"
+}

@@ -1,0 +1,14 @@
+# 凭证（App Secret 相当于密码）
+config.json
+
+# 个人账单数据
+backup/
+samples/*
+!samples/.gitkeep
+
+# 本机测试版会带上凭证，只保留发给别人用的那一份
+build/*
+!build/报销记一笔.shortcut
+
+.DS_Store
+__pycache__/
